@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw datasets and local labeling folders
+data/external/
+data/frames_to_label/
+data/my_test_windows/
+data/perclos_windows/
+data/perclos_windows_full_test/
+data/review/
+data/test_perclos_windows/
+data/raw/open/*
+data/raw/closed/*
+data/raw/partially_closed/*
+!data/raw/open/.gitkeep
+!data/raw/closed/.gitkeep
+
+# Generated outputs
+models/*.csv
+models/*.mp4
+models/*.avi
+models/*.mov
+models/*.jpg
+models/*.png
+models/*.ndjson
+models/*debug*/
+models/*preview*/
+models/slide_assets/
+models/ppt_rule_images/
+models/archived_old_videos_*/
+
+# Build and packaged app output
+build/
+dist/
+*.zip
+*.exe
+
+# Large local videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
